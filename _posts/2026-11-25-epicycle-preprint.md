@@ -24,5 +24,5 @@ Congratulations to all the co-authors!
 
 Here is an example of the interactive interface:
 
-<video src="assets/videos/EpiCycle_step3_inspect_v11.mp4" width="960" height="540" controls></video>
+<video src="assets/videos/EpiCycle_step3_inspect_v11.mp4" width="960" height="540" controls type="video/mp4"></video>
 
