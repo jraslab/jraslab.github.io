@@ -21,3 +21,8 @@ Importantly, we provide a user-friendly GUI that functions in the popular image 
 Congratulations to all the co-authors!
 
 ![Quitevis et al. 2026](/assets/images/Quitevis_etal_Fig6.png){: .align-center}
+
+Here is an example of the interactive interface:
+
+<video src="assets/videos/EpiCycle_step3_inspect_v11.mp4" width="960" height="540" controls></video>
+
