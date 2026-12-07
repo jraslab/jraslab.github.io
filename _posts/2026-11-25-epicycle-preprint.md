@@ -24,5 +24,9 @@ Congratulations to all the co-authors!
 
 Here is an example of the interactive interface:
 
-<video src="assets/videos/EpiCycle_step3_inspect_v11.mp4" width="960" height="540" controls type="video/mp4"></video>
+<video controls width="640" preload="metadata">
+  <source src="/assets/videos/EpiCycle_step3_inspect_v11.mp4" type="video/mp4">
+  Your browser does not support the MP4 video tag.
+</video>
+
 
